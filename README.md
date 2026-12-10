@@ -1,5 +1,7 @@
 # Marvel Guess Web
 
+[Jogar Marvel Guess na Vercel](https://marvel-guess-web.vercel.app) — acesso público, sem conta ou login.
+
 Versão web independente do [aplicativo Android](https://github.com/DanieI-Josh/Marvel-Guess), feita para Josh e Cecília. Jogo de dedução com 100 personagens da Marvel e retratos locais, adaptado para celular e computador.
 
 ## Executar
