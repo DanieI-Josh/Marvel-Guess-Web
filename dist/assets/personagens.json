@@ -1,0 +1,1862 @@
+[
+  {
+    "nome": "Hulk",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Radiação gama",
+    "afiliacoes": [
+      "Vingadores",
+      "Defensores"
+    ],
+    "poderes": [
+      "Força",
+      "Regeneração"
+    ],
+    "apelidos": [
+      "Bruce Banner"
+    ],
+    "retrato": "retratos/personagem_332.jpg"
+  },
+  {
+    "nome": "Viúva Negra",
+    "genero": "Mulher",
+    "tipo": "Herói",
+    "origem": "Humano",
+    "afiliacoes": [
+      "Vingadores",
+      "S.H.I.E.L.D."
+    ],
+    "poderes": [
+      "Combate",
+      "Espionagem"
+    ],
+    "apelidos": [
+      "Black Widow",
+      "Natasha Romanoff"
+    ],
+    "retrato": "retratos/personagem_107.jpg"
+  },
+  {
+    "nome": "Homem-Aranha",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Picada radioativa",
+    "afiliacoes": [
+      "Vingadores",
+      "Quarteto Fantástico"
+    ],
+    "poderes": [
+      "Agilidade",
+      "Sentido-aranha",
+      "Teias"
+    ],
+    "apelidos": [
+      "Spider-Man",
+      "Peter Parker"
+    ],
+    "retrato": "retratos/personagem_620.jpg"
+  },
+  {
+    "nome": "Homem de Ferro",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Humano",
+    "afiliacoes": [
+      "Vingadores",
+      "Illuminati"
+    ],
+    "poderes": [
+      "Tecnologia",
+      "Voo"
+    ],
+    "apelidos": [
+      "Iron Man",
+      "Tony Stark",
+      "Homem-de-Ferro"
+    ],
+    "retrato": "retratos/personagem_346.jpg"
+  },
+  {
+    "nome": "Capitão América",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Soro do supersoldado",
+    "afiliacoes": [
+      "Vingadores"
+    ],
+    "poderes": [
+      "Combate",
+      "Escudo"
+    ],
+    "apelidos": [
+      "Captain America",
+      "Steve Rogers"
+    ],
+    "retrato": "retratos/personagem_149.jpg"
+  },
+  {
+    "nome": "Thor",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Asgardiano",
+    "afiliacoes": [
+      "Vingadores",
+      "Asgard"
+    ],
+    "poderes": [
+      "Força",
+      "Raios",
+      "Voo"
+    ],
+    "apelidos": [
+      "Thor Odinson"
+    ],
+    "retrato": "retratos/personagem_659.jpg"
+  },
+  {
+    "nome": "Pantera Negra",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Humano",
+    "afiliacoes": [
+      "Vingadores",
+      "Wakanda"
+    ],
+    "poderes": [
+      "Agilidade",
+      "Tecnologia",
+      "Combate"
+    ],
+    "apelidos": [
+      "Black Panther",
+      "T'Challa"
+    ],
+    "retrato": "retratos/personagem_106.jpg"
+  },
+  {
+    "nome": "Gavião Arqueiro",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Humano",
+    "afiliacoes": [
+      "Vingadores"
+    ],
+    "poderes": [
+      "Arco",
+      "Combate"
+    ],
+    "apelidos": [
+      "Hawkeye",
+      "Clint Barton"
+    ],
+    "retrato": "retratos/personagem_313.jpg"
+  },
+  {
+    "nome": "Feiticeira Escarlate",
+    "genero": "Mulher",
+    "tipo": "Herói",
+    "origem": "Humano",
+    "afiliacoes": [
+      "Vingadores",
+      "Irmandade de Mutantes"
+    ],
+    "poderes": [
+      "Magia",
+      "Alteração da realidade"
+    ],
+    "apelidos": [
+      "Scarlet Witch",
+      "Wanda Maximoff"
+    ],
+    "retrato": "retratos/personagem_579.jpg"
+  },
+  {
+    "nome": "Doutor Estranho",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Humano",
+    "afiliacoes": [
+      "Defensores",
+      "Illuminati"
+    ],
+    "poderes": [
+      "Magia",
+      "Portais"
+    ],
+    "apelidos": [
+      "Doctor Strange",
+      "Stephen Strange"
+    ],
+    "retrato": "retratos/personagem_226.jpg"
+  },
+  {
+    "nome": "Wolverine",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Mutante",
+    "afiliacoes": [
+      "X-Men",
+      "Vingadores",
+      "X-Force"
+    ],
+    "poderes": [
+      "Regeneração",
+      "Garras"
+    ],
+    "apelidos": [
+      "Logan"
+    ],
+    "retrato": "retratos/personagem_717.jpg"
+  },
+  {
+    "nome": "Tempestade",
+    "genero": "Mulher",
+    "tipo": "Herói",
+    "origem": "Mutante",
+    "afiliacoes": [
+      "X-Men",
+      "Vingadores"
+    ],
+    "poderes": [
+      "Clima",
+      "Raios",
+      "Voo"
+    ],
+    "apelidos": [
+      "Storm",
+      "Ororo Munroe"
+    ],
+    "retrato": "retratos/personagem_638.jpg"
+  },
+  {
+    "nome": "Ciclope",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Mutante",
+    "afiliacoes": [
+      "X-Men"
+    ],
+    "poderes": [
+      "Rajadas ópticas"
+    ],
+    "apelidos": [
+      "Cyclops",
+      "Scott Summers"
+    ],
+    "retrato": "retratos/personagem_196.jpg"
+  },
+  {
+    "nome": "Jean Grey",
+    "genero": "Mulher",
+    "tipo": "Herói",
+    "origem": "Mutante",
+    "afiliacoes": [
+      "X-Men"
+    ],
+    "poderes": [
+      "Telepatia",
+      "Telecinese"
+    ],
+    "apelidos": [],
+    "retrato": "retratos/personagem_356.jpg"
+  },
+  {
+    "nome": "Coisa",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Raios cósmicos",
+    "afiliacoes": [
+      "Quarteto Fantástico"
+    ],
+    "poderes": [
+      "Força",
+      "Resistência"
+    ],
+    "apelidos": [
+      "Thing",
+      "Ben Grimm"
+    ],
+    "retrato": "retratos/personagem_658.jpg"
+  },
+  {
+    "nome": "Mulher Invisível",
+    "genero": "Mulher",
+    "tipo": "Herói",
+    "origem": "Raios cósmicos",
+    "afiliacoes": [
+      "Quarteto Fantástico"
+    ],
+    "poderes": [
+      "Invisibilidade",
+      "Campos de força"
+    ],
+    "apelidos": [
+      "Invisible Woman",
+      "Susan Storm Richards",
+      "Sue Storm",
+      "Susan Storm"
+    ],
+    "retrato": "retratos/personagem_344.jpg"
+  },
+  {
+    "nome": "Doutor Destino",
+    "genero": "Homem",
+    "tipo": "Vilão",
+    "origem": "Humano",
+    "afiliacoes": [
+      "Latvéria"
+    ],
+    "poderes": [
+      "Magia",
+      "Tecnologia"
+    ],
+    "apelidos": [
+      "Doctor Doom",
+      "Victor von Doom"
+    ],
+    "retrato": "retratos/personagem_222.jpg"
+  },
+  {
+    "nome": "Surfista Prateado",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Alienígena",
+    "afiliacoes": [
+      "Arautos de Galactus",
+      "Defensores"
+    ],
+    "poderes": [
+      "Poder cósmico",
+      "Voo"
+    ],
+    "apelidos": [
+      "Silver Surfer",
+      "Norrin Radd"
+    ],
+    "retrato": "retratos/personagem_598.jpg"
+  },
+  {
+    "nome": "Mulher-Hulk",
+    "genero": "Mulher",
+    "tipo": "Herói",
+    "origem": "Radiação gama",
+    "afiliacoes": [
+      "Vingadores",
+      "Quarteto Fantástico"
+    ],
+    "poderes": [
+      "Força",
+      "Resistência"
+    ],
+    "apelidos": [
+      "She-Hulk",
+      "Jennifer Walters"
+    ],
+    "retrato": "retratos/personagem_589.jpg"
+  },
+  {
+    "nome": "Groot",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Alienígena",
+    "afiliacoes": [
+      "Guardiões da Galáxia"
+    ],
+    "poderes": [
+      "Regeneração",
+      "Força"
+    ],
+    "apelidos": [],
+    "retrato": "retratos/personagem_303.jpg"
+  },
+  {
+    "nome": "Capitã Marvel",
+    "genero": "Mulher",
+    "tipo": "Herói",
+    "origem": "Híbrido humano-Kree",
+    "afiliacoes": [
+      "Vingadores"
+    ],
+    "poderes": [
+      "Voo",
+      "Absorção de energia",
+      "Força"
+    ],
+    "apelidos": [
+      "Captain Marvel",
+      "Carol Danvers"
+    ],
+    "retrato": "retratos/personagem_157.jpg"
+  },
+  {
+    "nome": "Visão",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Androide",
+    "afiliacoes": [
+      "Vingadores"
+    ],
+    "poderes": [
+      "Intangibilidade",
+      "Voo",
+      "Rajadas de energia"
+    ],
+    "apelidos": [
+      "Vision"
+    ],
+    "retrato": "retratos/personagem_697.jpg"
+  },
+  {
+    "nome": "Falcão",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Humano",
+    "afiliacoes": [
+      "Vingadores"
+    ],
+    "poderes": [
+      "Voo",
+      "Combate"
+    ],
+    "apelidos": [
+      "Falcon",
+      "Sam Wilson"
+    ],
+    "retrato": "retratos/personagem_251.jpg"
+  },
+  {
+    "nome": "Soldado Invernal",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Soro do supersoldado",
+    "afiliacoes": [
+      "Vingadores",
+      "Thunderbolts"
+    ],
+    "poderes": [
+      "Combate",
+      "Braço biônico"
+    ],
+    "apelidos": [
+      "Winter Soldier",
+      "Bucky Barnes"
+    ],
+    "retrato": "retratos/personagem_714.jpg"
+  },
+  {
+    "nome": "Máquina de Combate",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Humano",
+    "afiliacoes": [
+      "Vingadores"
+    ],
+    "poderes": [
+      "Tecnologia",
+      "Voo",
+      "Armas"
+    ],
+    "apelidos": [
+      "War Machine",
+      "James Rupert Rhodes"
+    ],
+    "retrato": "retratos/personagem_703.jpg"
+  },
+  {
+    "nome": "Homem-Formiga",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Humano",
+    "afiliacoes": [
+      "Vingadores"
+    ],
+    "poderes": [
+      "Alteração de tamanho",
+      "Tecnologia"
+    ],
+    "apelidos": [
+      "Ant-Man II",
+      "Scott Lang",
+      "Ant-Man"
+    ],
+    "retrato": "retratos/personagem_31.jpg"
+  },
+  {
+    "nome": "Vespa",
+    "genero": "Mulher",
+    "tipo": "Herói",
+    "origem": "Humano",
+    "afiliacoes": [
+      "Vingadores"
+    ],
+    "poderes": [
+      "Alteração de tamanho",
+      "Voo",
+      "Rajadas de energia"
+    ],
+    "apelidos": [
+      "Wasp",
+      "Janet Van Dyne"
+    ],
+    "retrato": "retratos/personagem_708.jpg"
+  },
+  {
+    "nome": "Mercúrio",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Experimento",
+    "afiliacoes": [
+      "Vingadores",
+      "Irmandade de Mutantes"
+    ],
+    "poderes": [
+      "Supervelocidade"
+    ],
+    "apelidos": [
+      "Quicksilver",
+      "Pietro Django Maximoff"
+    ],
+    "retrato": "retratos/personagem_536.jpg"
+  },
+  {
+    "nome": "Demolidor",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Acidente radioativo",
+    "afiliacoes": [
+      "Defensores"
+    ],
+    "poderes": [
+      "Sentidos aguçados",
+      "Combate",
+      "Agilidade"
+    ],
+    "apelidos": [
+      "Daredevil",
+      "Matt Murdock"
+    ],
+    "retrato": "retratos/personagem_201.jpg"
+  },
+  {
+    "nome": "Justiceiro",
+    "genero": "Homem",
+    "tipo": "Anti-herói",
+    "origem": "Humano",
+    "afiliacoes": [
+      "Thunderbolts"
+    ],
+    "poderes": [
+      "Armas",
+      "Combate"
+    ],
+    "apelidos": [
+      "Punisher",
+      "Frank Castle"
+    ],
+    "retrato": "retratos/personagem_530.jpg"
+  },
+  {
+    "nome": "Elektra",
+    "genero": "Mulher",
+    "tipo": "Anti-herói",
+    "origem": "Humano",
+    "afiliacoes": [
+      "Defensores",
+      "Tentáculo"
+    ],
+    "poderes": [
+      "Combate",
+      "Armas"
+    ],
+    "apelidos": [
+      "Elektra Natchios"
+    ],
+    "retrato": "retratos/personagem_238.jpg"
+  },
+  {
+    "nome": "Luke Cage",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Experimento",
+    "afiliacoes": [
+      "Defensores",
+      "Vingadores",
+      "Heróis de Aluguel"
+    ],
+    "poderes": [
+      "Força",
+      "Resistência"
+    ],
+    "apelidos": [],
+    "retrato": "retratos/personagem_416.jpg"
+  },
+  {
+    "nome": "Jessica Jones",
+    "genero": "Mulher",
+    "tipo": "Herói",
+    "origem": "Experimento",
+    "afiliacoes": [
+      "Defensores",
+      "Vingadores"
+    ],
+    "poderes": [
+      "Força",
+      "Voo"
+    ],
+    "apelidos": [
+      "Jessica Campbell Jones Cage"
+    ],
+    "retrato": "retratos/personagem_361.jpg"
+  },
+  {
+    "nome": "Punho de Ferro",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Poder místico",
+    "afiliacoes": [
+      "Defensores",
+      "Heróis de Aluguel"
+    ],
+    "poderes": [
+      "Combate",
+      "Energia chi"
+    ],
+    "apelidos": [
+      "Iron Fist",
+      "Danny Rand"
+    ],
+    "retrato": "retratos/personagem_345.jpg"
+  },
+  {
+    "nome": "Cavaleiro da Lua",
+    "genero": "Homem",
+    "tipo": "Anti-herói",
+    "origem": "Poder místico",
+    "afiliacoes": [
+      "Vingadores da Costa Oeste",
+      "Filhos da Meia-Noite"
+    ],
+    "poderes": [
+      "Combate",
+      "Armas"
+    ],
+    "apelidos": [
+      "Moon Knight",
+      "Marc Spector"
+    ],
+    "retrato": "retratos/personagem_470.jpg"
+  },
+  {
+    "nome": "Blade",
+    "genero": "Homem",
+    "tipo": "Anti-herói",
+    "origem": "Híbrido humano-vampiro",
+    "afiliacoes": [
+      "Filhos da Meia-Noite",
+      "Vingadores"
+    ],
+    "poderes": [
+      "Força",
+      "Regeneração",
+      "Combate"
+    ],
+    "apelidos": [
+      "Eric Brooks"
+    ],
+    "retrato": "retratos/personagem_112.jpg"
+  },
+  {
+    "nome": "Motoqueiro Fantasma",
+    "genero": "Homem",
+    "tipo": "Anti-herói",
+    "origem": "Pacto sobrenatural",
+    "afiliacoes": [
+      "Filhos da Meia-Noite"
+    ],
+    "poderes": [
+      "Fogo infernal",
+      "Regeneração",
+      "Olhar de penitência"
+    ],
+    "apelidos": [
+      "Ghost Rider",
+      "Johnny Blaze"
+    ],
+    "retrato": "retratos/personagem_280.jpg"
+  },
+  {
+    "nome": "Deadpool",
+    "genero": "Homem",
+    "tipo": "Anti-herói",
+    "origem": "Experimento",
+    "afiliacoes": [
+      "X-Force",
+      "Vingadores"
+    ],
+    "poderes": [
+      "Regeneração",
+      "Combate",
+      "Armas"
+    ],
+    "apelidos": [
+      "Wade Wilson"
+    ],
+    "retrato": "retratos/personagem_213.jpg"
+  },
+  {
+    "nome": "Cable",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Mutante",
+    "afiliacoes": [
+      "X-Men",
+      "X-Force"
+    ],
+    "poderes": [
+      "Telepatia",
+      "Telecinese",
+      "Tecnologia"
+    ],
+    "apelidos": [
+      "Nathan Summers"
+    ],
+    "retrato": "retratos/personagem_145.jpg"
+  },
+  {
+    "nome": "Dominó",
+    "genero": "Mulher",
+    "tipo": "Herói",
+    "origem": "Mutante",
+    "afiliacoes": [
+      "X-Force",
+      "X-Men"
+    ],
+    "poderes": [
+      "Manipulação da sorte",
+      "Armas"
+    ],
+    "apelidos": [
+      "Domino",
+      "Neena Thurman"
+    ],
+    "retrato": "retratos/personagem_227.jpg"
+  },
+  {
+    "nome": "Professor Xavier",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Mutante",
+    "afiliacoes": [
+      "X-Men",
+      "Illuminati"
+    ],
+    "poderes": [
+      "Telepatia"
+    ],
+    "apelidos": [
+      "Professor X",
+      "Charles Francis Xavier",
+      "Charles Xavier"
+    ],
+    "retrato": "retratos/personagem_527.jpg"
+  },
+  {
+    "nome": "Magneto",
+    "genero": "Homem",
+    "tipo": "Anti-herói",
+    "origem": "Mutante",
+    "afiliacoes": [
+      "X-Men",
+      "Irmandade de Mutantes"
+    ],
+    "poderes": [
+      "Magnetismo",
+      "Voo"
+    ],
+    "apelidos": [
+      "Erik Magnus Lensherr",
+      "Erik Lehnsherr"
+    ],
+    "retrato": "retratos/personagem_423.jpg"
+  },
+  {
+    "nome": "Mística",
+    "genero": "Mulher",
+    "tipo": "Vilão",
+    "origem": "Mutante",
+    "afiliacoes": [
+      "Irmandade de Mutantes",
+      "X-Men"
+    ],
+    "poderes": [
+      "Metamorfose",
+      "Espionagem"
+    ],
+    "apelidos": [
+      "Mystique",
+      "Raven Darkholme"
+    ],
+    "retrato": "retratos/personagem_480.jpg"
+  },
+  {
+    "nome": "Fera",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Mutante",
+    "afiliacoes": [
+      "X-Men",
+      "Vingadores"
+    ],
+    "poderes": [
+      "Força",
+      "Agilidade",
+      "Intelecto"
+    ],
+    "apelidos": [
+      "Beast",
+      "Henry Philip McCoy",
+      "Hank McCoy"
+    ],
+    "retrato": "retratos/personagem_75.jpg"
+  },
+  {
+    "nome": "Noturno",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Mutante",
+    "afiliacoes": [
+      "X-Men",
+      "Excalibur"
+    ],
+    "poderes": [
+      "Teletransporte",
+      "Agilidade"
+    ],
+    "apelidos": [
+      "Nightcrawler",
+      "Kurt Wagner"
+    ],
+    "retrato": "retratos/personagem_490.jpg"
+  },
+  {
+    "nome": "Colossus",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Mutante",
+    "afiliacoes": [
+      "X-Men"
+    ],
+    "poderes": [
+      "Corpo de metal",
+      "Força",
+      "Resistência"
+    ],
+    "apelidos": [
+      "Piotr Nikolaievitch Rasputin"
+    ],
+    "retrato": "retratos/personagem_185.jpg"
+  },
+  {
+    "nome": "Vampira",
+    "genero": "Mulher",
+    "tipo": "Herói",
+    "origem": "Mutante",
+    "afiliacoes": [
+      "X-Men",
+      "Vingadores"
+    ],
+    "poderes": [
+      "Absorção de poderes",
+      "Força",
+      "Voo"
+    ],
+    "apelidos": [
+      "Rogue",
+      "Anna Marie"
+    ],
+    "retrato": "retratos/personagem_567.jpg"
+  },
+  {
+    "nome": "Gambit",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Mutante",
+    "afiliacoes": [
+      "X-Men"
+    ],
+    "poderes": [
+      "Energia cinética",
+      "Combate"
+    ],
+    "apelidos": [
+      "Remy Etienne LeBeau",
+      "Remy LeBeau"
+    ],
+    "retrato": "retratos/personagem_274.jpg"
+  },
+  {
+    "nome": "Homem de Gelo",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Mutante",
+    "afiliacoes": [
+      "X-Men"
+    ],
+    "poderes": [
+      "Gelo",
+      "Regeneração"
+    ],
+    "apelidos": [
+      "Iceman",
+      "Bobby Drake"
+    ],
+    "retrato": "retratos/personagem_339.jpg"
+  },
+  {
+    "nome": "Kitty Pryde",
+    "genero": "Mulher",
+    "tipo": "Herói",
+    "origem": "Mutante",
+    "afiliacoes": [
+      "X-Men",
+      "Excalibur",
+      "Guardiões da Galáxia"
+    ],
+    "poderes": [
+      "Intangibilidade"
+    ],
+    "apelidos": [
+      "Shadowcat",
+      "Lince Negra"
+    ],
+    "retrato": "retratos/personagem_586.jpg"
+  },
+  {
+    "nome": "Psylocke",
+    "genero": "Mulher",
+    "tipo": "Herói",
+    "origem": "Mutante",
+    "afiliacoes": [
+      "X-Men",
+      "X-Force"
+    ],
+    "poderes": [
+      "Telepatia",
+      "Telecinese",
+      "Combate"
+    ],
+    "apelidos": [
+      "Elizabeth Braddock"
+    ],
+    "retrato": "retratos/personagem_529.jpg"
+  },
+  {
+    "nome": "Arcanjo",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Mutante",
+    "afiliacoes": [
+      "X-Men",
+      "X-Force"
+    ],
+    "poderes": [
+      "Voo",
+      "Asas metálicas"
+    ],
+    "apelidos": [
+      "Archangel",
+      "Warren Kenneth Worthington III",
+      "Anjo",
+      "Angel",
+      "Warren Worthington"
+    ],
+    "retrato": "retratos/personagem_40.jpg"
+  },
+  {
+    "nome": "Emma Frost",
+    "genero": "Mulher",
+    "tipo": "Herói",
+    "origem": "Mutante",
+    "afiliacoes": [
+      "X-Men",
+      "Clube do Inferno"
+    ],
+    "poderes": [
+      "Telepatia",
+      "Corpo de diamante"
+    ],
+    "apelidos": [],
+    "retrato": "retratos/personagem_241.jpg"
+  },
+  {
+    "nome": "Jubileu",
+    "genero": "Mulher",
+    "tipo": "Herói",
+    "origem": "Mutante",
+    "afiliacoes": [
+      "X-Men"
+    ],
+    "poderes": [
+      "Explosões de energia"
+    ],
+    "apelidos": [
+      "Jubilee",
+      "Jubilation Lee"
+    ],
+    "retrato": "retratos/personagem_372.jpg"
+  },
+  {
+    "nome": "Bishop",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Mutante",
+    "afiliacoes": [
+      "X-Men"
+    ],
+    "poderes": [
+      "Absorção de energia",
+      "Rajadas de energia"
+    ],
+    "apelidos": [
+      "Lucas Bishop"
+    ],
+    "retrato": "retratos/personagem_92.jpg"
+  },
+  {
+    "nome": "X-23",
+    "genero": "Mulher",
+    "tipo": "Herói",
+    "origem": "Clone mutante",
+    "afiliacoes": [
+      "X-Men",
+      "X-Force"
+    ],
+    "poderes": [
+      "Regeneração",
+      "Garras"
+    ],
+    "apelidos": [
+      "Laura Kinney"
+    ],
+    "retrato": "retratos/personagem_723.jpg"
+  },
+  {
+    "nome": "Apocalipse",
+    "genero": "Homem",
+    "tipo": "Vilão",
+    "origem": "Mutante",
+    "afiliacoes": [
+      "Cavaleiros do Apocalipse"
+    ],
+    "poderes": [
+      "Metamorfose",
+      "Força",
+      "Regeneração"
+    ],
+    "apelidos": [
+      "Apocalypse",
+      "En Sabah Nur"
+    ],
+    "retrato": "retratos/personagem_35.jpg"
+  },
+  {
+    "nome": "Dentes de Sabre",
+    "genero": "Homem",
+    "tipo": "Vilão",
+    "origem": "Mutante",
+    "afiliacoes": [
+      "Irmandade de Mutantes",
+      "Carrascos"
+    ],
+    "poderes": [
+      "Regeneração",
+      "Garras",
+      "Sentidos aguçados"
+    ],
+    "apelidos": [
+      "Sabretooth",
+      "Victor Creed"
+    ],
+    "retrato": "retratos/personagem_570.jpg"
+  },
+  {
+    "nome": "Fanático",
+    "genero": "Homem",
+    "tipo": "Vilão",
+    "origem": "Poder místico",
+    "afiliacoes": [
+      "Irmandade de Mutantes",
+      "X-Men"
+    ],
+    "poderes": [
+      "Força",
+      "Resistência"
+    ],
+    "apelidos": [
+      "Juggernaut",
+      "Cain Marko"
+    ],
+    "retrato": "retratos/personagem_374.jpg"
+  },
+  {
+    "nome": "Senhor Sinistro",
+    "genero": "Homem",
+    "tipo": "Vilão",
+    "origem": "Experimento",
+    "afiliacoes": [
+      "Carrascos"
+    ],
+    "poderes": [
+      "Genética",
+      "Regeneração",
+      "Telepatia"
+    ],
+    "apelidos": [
+      "Mister Sinister",
+      "Nathaniel Essex"
+    ],
+    "retrato": "retratos/personagem_460.jpg"
+  },
+  {
+    "nome": "Senhor Fantástico",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Raios cósmicos",
+    "afiliacoes": [
+      "Quarteto Fantástico",
+      "Illuminati"
+    ],
+    "poderes": [
+      "Elasticidade",
+      "Intelecto"
+    ],
+    "apelidos": [
+      "Mister Fantastic",
+      "Reed Richards"
+    ],
+    "retrato": "retratos/personagem_456.jpg"
+  },
+  {
+    "nome": "Tocha Humana",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Raios cósmicos",
+    "afiliacoes": [
+      "Quarteto Fantástico"
+    ],
+    "poderes": [
+      "Fogo",
+      "Voo"
+    ],
+    "apelidos": [
+      "Human Torch",
+      "Johnny Storm"
+    ],
+    "retrato": "retratos/personagem_333.jpg"
+  },
+  {
+    "nome": "Namor",
+    "genero": "Homem",
+    "tipo": "Anti-herói",
+    "origem": "Híbrido humano-atlante",
+    "afiliacoes": [
+      "Defensores",
+      "Illuminati",
+      "Atlântida"
+    ],
+    "poderes": [
+      "Força",
+      "Voo",
+      "Respiração aquática"
+    ],
+    "apelidos": [
+      "Namor McKenzie"
+    ],
+    "retrato": "retratos/personagem_481.jpg"
+  },
+  {
+    "nome": "Raio Negro",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Inumano",
+    "afiliacoes": [
+      "Inumanos",
+      "Illuminati"
+    ],
+    "poderes": [
+      "Voz sônica",
+      "Voo",
+      "Força"
+    ],
+    "apelidos": [
+      "Black Bolt",
+      "Blackagar Boltagon"
+    ],
+    "retrato": "retratos/personagem_96.jpg"
+  },
+  {
+    "nome": "Medusa",
+    "genero": "Mulher",
+    "tipo": "Herói",
+    "origem": "Inumano",
+    "afiliacoes": [
+      "Inumanos",
+      "Quarteto Fantástico"
+    ],
+    "poderes": [
+      "Cabelo preênsil"
+    ],
+    "apelidos": [
+      "Medusalith Amaquelin Boltagon"
+    ],
+    "retrato": "retratos/personagem_441.jpg"
+  },
+  {
+    "nome": "Cristal",
+    "genero": "Mulher",
+    "tipo": "Herói",
+    "origem": "Inumano",
+    "afiliacoes": [
+      "Inumanos",
+      "Vingadores",
+      "Quarteto Fantástico"
+    ],
+    "poderes": [
+      "Controle dos elementos"
+    ],
+    "apelidos": [
+      "Crystal",
+      "Crystallia Amaquelin"
+    ],
+    "retrato": "retratos/personagem_191.jpg"
+  },
+  {
+    "nome": "Nova",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Força Nova",
+    "afiliacoes": [
+      "Tropa Nova",
+      "Guardiões da Galáxia"
+    ],
+    "poderes": [
+      "Voo",
+      "Força",
+      "Rajadas de energia"
+    ],
+    "apelidos": [
+      "Richard Rider"
+    ],
+    "retrato": "retratos/personagem_496.jpg"
+  },
+  {
+    "nome": "Adam Warlock",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Ser artificial",
+    "afiliacoes": [
+      "Guardiões da Galáxia",
+      "Guarda do Infinito"
+    ],
+    "poderes": [
+      "Poder cósmico",
+      "Voo",
+      "Manipulação de almas"
+    ],
+    "apelidos": [
+      "Him",
+      "Ele"
+    ],
+    "retrato": "retratos/personagem_705.jpg"
+  },
+  {
+    "nome": "Senhor das Estrelas",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Híbrido humano-alienígena",
+    "afiliacoes": [
+      "Guardiões da Galáxia"
+    ],
+    "poderes": [
+      "Armas",
+      "Tecnologia"
+    ],
+    "apelidos": [
+      "Star-Lord",
+      "Peter Jason Quill"
+    ],
+    "retrato": "retratos/personagem_630.jpg"
+  },
+  {
+    "nome": "Gamora",
+    "genero": "Mulher",
+    "tipo": "Herói",
+    "origem": "Alienígena",
+    "afiliacoes": [
+      "Guardiões da Galáxia",
+      "Guarda do Infinito"
+    ],
+    "poderes": [
+      "Combate",
+      "Agilidade",
+      "Armas"
+    ],
+    "apelidos": [
+      "Gamora Zen Whoberi Ben Titan"
+    ],
+    "retrato": "retratos/personagem_275.jpg"
+  },
+  {
+    "nome": "Drax",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Ressurreição cósmica",
+    "afiliacoes": [
+      "Guardiões da Galáxia",
+      "Guarda do Infinito"
+    ],
+    "poderes": [
+      "Força",
+      "Resistência",
+      "Combate"
+    ],
+    "apelidos": [
+      "Drax the Destroyer",
+      "Arthur Sampson Douglas"
+    ],
+    "retrato": "retratos/personagem_234.jpg",
+    "retratoZoom": 2.0,
+    "retratoFocoY": 0.55
+  },
+  {
+    "nome": "Rocket Raccoon",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Experimento",
+    "afiliacoes": [
+      "Guardiões da Galáxia"
+    ],
+    "poderes": [
+      "Armas",
+      "Tecnologia",
+      "Intelecto"
+    ],
+    "apelidos": [
+      "Rocket",
+      "Rocket Racoon"
+    ],
+    "retrato": "retratos/personagem_566.jpg"
+  },
+  {
+    "nome": "Mantis",
+    "genero": "Mulher",
+    "tipo": "Herói",
+    "origem": "Humano aprimorado",
+    "afiliacoes": [
+      "Guardiões da Galáxia",
+      "Vingadores"
+    ],
+    "poderes": [
+      "Empatia",
+      "Combate"
+    ],
+    "apelidos": [],
+    "retrato": "retratos/personagem_431.jpg"
+  },
+  {
+    "nome": "Nebulosa",
+    "genero": "Mulher",
+    "tipo": "Anti-herói",
+    "origem": "Alienígena",
+    "afiliacoes": [
+      "Guardiões da Galáxia"
+    ],
+    "poderes": [
+      "Cibernética",
+      "Armas",
+      "Combate"
+    ],
+    "apelidos": [
+      "Nebula"
+    ],
+    "retrato": "retratos/personagem_487.jpg"
+  },
+  {
+    "nome": "Thanos",
+    "genero": "Homem",
+    "tipo": "Vilão",
+    "origem": "Eterno de Titã",
+    "afiliacoes": [
+      "Ordem Negra"
+    ],
+    "poderes": [
+      "Força",
+      "Energia cósmica",
+      "Intelecto"
+    ],
+    "apelidos": [],
+    "retrato": "retratos/personagem_655.jpg"
+  },
+  {
+    "nome": "Loki",
+    "genero": "Homem",
+    "tipo": "Anti-herói",
+    "origem": "Gigante de gelo",
+    "afiliacoes": [
+      "Asgard"
+    ],
+    "poderes": [
+      "Magia",
+      "Ilusões",
+      "Metamorfose"
+    ],
+    "apelidos": [
+      "Loki Laufeyson"
+    ],
+    "retrato": "retratos/personagem_414.jpg"
+  },
+  {
+    "nome": "Ultron",
+    "genero": "Homem",
+    "tipo": "Vilão",
+    "origem": "Androide",
+    "afiliacoes": [
+      "Mestres do Terror"
+    ],
+    "poderes": [
+      "Tecnologia",
+      "Rajadas de energia",
+      "Resistência"
+    ],
+    "apelidos": [],
+    "retrato": "retratos/personagem_680.jpg"
+  },
+  {
+    "nome": "Galactus",
+    "genero": "Homem",
+    "tipo": "Vilão",
+    "origem": "Ser cósmico",
+    "afiliacoes": [
+      "Arautos de Galactus"
+    ],
+    "poderes": [
+      "Poder cósmico",
+      "Absorção de energia"
+    ],
+    "apelidos": [
+      "Galan"
+    ],
+    "retrato": "retratos/personagem_273.jpg"
+  },
+  {
+    "nome": "Doutor Octopus",
+    "genero": "Homem",
+    "tipo": "Vilão",
+    "origem": "Humano",
+    "afiliacoes": [
+      "Sexteto Sinistro"
+    ],
+    "poderes": [
+      "Tentáculos mecânicos",
+      "Intelecto"
+    ],
+    "apelidos": [
+      "Doctor Octopus",
+      "Otto Octavius"
+    ],
+    "retrato": "retratos/personagem_225.jpg"
+  },
+  {
+    "nome": "Duende Verde",
+    "genero": "Homem",
+    "tipo": "Vilão",
+    "origem": "Soro experimental",
+    "afiliacoes": [
+      "Thunderbolts",
+      "Vingadores Sombrios"
+    ],
+    "poderes": [
+      "Força",
+      "Tecnologia",
+      "Armas"
+    ],
+    "apelidos": [
+      "Green Goblin",
+      "Norman Osborn"
+    ],
+    "retrato": "retratos/personagem_299.jpg"
+  },
+  {
+    "nome": "Venom",
+    "genero": "Homem",
+    "tipo": "Anti-herói",
+    "origem": "Simbionte",
+    "afiliacoes": [
+      "Protetores Letais",
+      "Thunderbolts"
+    ],
+    "poderes": [
+      "Força",
+      "Regeneração",
+      "Teias"
+    ],
+    "apelidos": [
+      "Eddie Brock"
+    ],
+    "retrato": "retratos/personagem_687.jpg"
+  },
+  {
+    "nome": "Carnificina",
+    "genero": "Homem",
+    "tipo": "Vilão",
+    "origem": "Simbionte",
+    "afiliacoes": [
+      "Família Carnificina"
+    ],
+    "poderes": [
+      "Metamorfose",
+      "Regeneração",
+      "Força"
+    ],
+    "apelidos": [
+      "Carnage",
+      "Cletus Kasady"
+    ],
+    "retrato": "retratos/personagem_162.jpg"
+  },
+  {
+    "nome": "Rei do Crime",
+    "genero": "Homem",
+    "tipo": "Vilão",
+    "origem": "Humano",
+    "afiliacoes": [
+      "Tentáculo",
+      "Crime organizado"
+    ],
+    "poderes": [
+      "Força",
+      "Combate",
+      "Influência criminal"
+    ],
+    "apelidos": [
+      "Kingpin",
+      "Wilson Grant Fisk"
+    ],
+    "retrato": "retratos/personagem_391.png"
+  },
+  {
+    "nome": "Mystério",
+    "genero": "Homem",
+    "tipo": "Vilão",
+    "origem": "Humano",
+    "afiliacoes": [
+      "Sexteto Sinistro"
+    ],
+    "poderes": [
+      "Ilusões",
+      "Tecnologia"
+    ],
+    "apelidos": [
+      "Mysterio",
+      "Quentin Beck",
+      "Misterio"
+    ],
+    "retrato": "retratos/personagem_479.jpg"
+  },
+  {
+    "nome": "Electro",
+    "genero": "Homem",
+    "tipo": "Vilão",
+    "origem": "Acidente elétrico",
+    "afiliacoes": [
+      "Sexteto Sinistro"
+    ],
+    "poderes": [
+      "Eletricidade"
+    ],
+    "apelidos": [
+      "Maxwell Dillon"
+    ],
+    "retrato": "retratos/personagem_237.jpg"
+  },
+  {
+    "nome": "Homem-Areia",
+    "genero": "Homem",
+    "tipo": "Vilão",
+    "origem": "Acidente radioativo",
+    "afiliacoes": [
+      "Sexteto Sinistro",
+      "Vingadores"
+    ],
+    "poderes": [
+      "Controle da areia",
+      "Metamorfose"
+    ],
+    "apelidos": [
+      "Sandman",
+      "William Baker"
+    ],
+    "retrato": "retratos/personagem_572.jpg"
+  },
+  {
+    "nome": "Lagarto",
+    "genero": "Homem",
+    "tipo": "Vilão",
+    "origem": "Experimento",
+    "afiliacoes": [
+      "Sexteto Sinistro"
+    ],
+    "poderes": [
+      "Regeneração",
+      "Força",
+      "Agilidade"
+    ],
+    "apelidos": [
+      "Lizard",
+      "Curtis Connors"
+    ],
+    "retrato": "retratos/personagem_412.jpg"
+  },
+  {
+    "nome": "Abutre",
+    "genero": "Homem",
+    "tipo": "Vilão",
+    "origem": "Humano",
+    "afiliacoes": [
+      "Sexteto Sinistro"
+    ],
+    "poderes": [
+      "Voo",
+      "Tecnologia"
+    ],
+    "apelidos": [
+      "Vulture",
+      "Adrian Toomes"
+    ],
+    "retrato": "retratos/personagem_701.jpg"
+  },
+  {
+    "nome": "Kraven",
+    "genero": "Homem",
+    "tipo": "Vilão",
+    "origem": "Poção mística",
+    "afiliacoes": [
+      "Sexteto Sinistro"
+    ],
+    "poderes": [
+      "Sentidos aguçados",
+      "Combate",
+      "Força"
+    ],
+    "apelidos": [
+      "Kraven the Hunter",
+      "Sergei Kravinoff",
+      "Kraven o Caçador"
+    ],
+    "retrato": "retratos/personagem_395.jpg"
+  },
+  {
+    "nome": "Rino",
+    "genero": "Homem",
+    "tipo": "Vilão",
+    "origem": "Experimento",
+    "afiliacoes": [
+      "Sexteto Sinistro"
+    ],
+    "poderes": [
+      "Força",
+      "Resistência"
+    ],
+    "apelidos": [
+      "Rhino",
+      "Aleksei Mikhailovich Sytsevich"
+    ],
+    "retrato": "retratos/personagem_556.jpg"
+  },
+  {
+    "nome": "Caveira Vermelha",
+    "genero": "Homem",
+    "tipo": "Vilão",
+    "origem": "Humano",
+    "afiliacoes": [
+      "Hydra"
+    ],
+    "poderes": [
+      "Estratégia",
+      "Armas",
+      "Combate"
+    ],
+    "apelidos": [
+      "Red Skull",
+      "Johann Shmidt"
+    ],
+    "retrato": "retratos/personagem_550.jpg"
+  },
+  {
+    "nome": "Mandarim",
+    "genero": "Homem",
+    "tipo": "Vilão",
+    "origem": "Humano",
+    "afiliacoes": [
+      "Corporação Prometheus"
+    ],
+    "poderes": [
+      "Tecnologia",
+      "Rajadas de energia",
+      "Combate"
+    ],
+    "apelidos": [
+      "Mandarin",
+      "Khan"
+    ],
+    "retrato": "retratos/personagem_430.jpg"
+  },
+  {
+    "nome": "Abominável",
+    "genero": "Homem",
+    "tipo": "Vilão",
+    "origem": "Radiação gama",
+    "afiliacoes": [
+      "Mestres do Terror"
+    ],
+    "poderes": [
+      "Força",
+      "Resistência"
+    ],
+    "apelidos": [
+      "Abomination",
+      "Emil Blonsky"
+    ],
+    "retrato": "retratos/personagem_4.jpg"
+  },
+  {
+    "nome": "Hela",
+    "genero": "Mulher",
+    "tipo": "Vilão",
+    "origem": "Asgardiano",
+    "afiliacoes": [
+      "Hel"
+    ],
+    "poderes": [
+      "Magia",
+      "Manipulação da morte"
+    ],
+    "apelidos": [],
+    "retrato": "retratos/personagem_321.jpg"
+  },
+  {
+    "nome": "Odin",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Asgardiano",
+    "afiliacoes": [
+      "Asgard"
+    ],
+    "poderes": [
+      "Magia",
+      "Força",
+      "Força de Odin"
+    ],
+    "apelidos": [
+      "Odin Borson"
+    ],
+    "retrato": "retratos/personagem_498.jpg"
+  },
+  {
+    "nome": "Dormammu",
+    "genero": "Homem",
+    "tipo": "Vilão",
+    "origem": "Ser dimensional",
+    "afiliacoes": [
+      "Dimensão Sombria"
+    ],
+    "poderes": [
+      "Magia",
+      "Manipulação dimensional"
+    ],
+    "apelidos": [],
+    "retrato": "retratos/personagem_232.jpg"
+  },
+  {
+    "nome": "Nick Fury",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Humano",
+    "afiliacoes": [
+      "S.H.I.E.L.D."
+    ],
+    "poderes": [
+      "Espionagem",
+      "Armas",
+      "Combate"
+    ],
+    "apelidos": [
+      "Nicholas Joseph Fury"
+    ],
+    "retrato": "retratos/personagem_489.jpg"
+  },
+  {
+    "nome": "Homem-Aranha (Miles Morales)",
+    "genero": "Homem",
+    "tipo": "Herói",
+    "origem": "Picada geneticamente alterada",
+    "afiliacoes": [
+      "Campeões",
+      "Vingadores"
+    ],
+    "poderes": [
+      "Agilidade",
+      "Teias",
+      "Bioeletricidade",
+      "Invisibilidade"
+    ],
+    "apelidos": [
+      "Miles Morales",
+      "Spider-Man Miles Morales",
+      "Homem Aranha Miles"
+    ],
+    "retrato": "retratos/personagem_9001.jpg"
+  },
+  {
+    "nome": "Ms. Marvel",
+    "genero": "Mulher",
+    "tipo": "Herói",
+    "origem": "Inumano e mutante",
+    "afiliacoes": [
+      "Campeões",
+      "Vingadores",
+      "X-Men"
+    ],
+    "poderes": [
+      "Elasticidade",
+      "Alteração de tamanho",
+      "Regeneração"
+    ],
+    "apelidos": [
+      "Kamala Khan",
+      "Miss Marvel",
+      "Ms Marvel"
+    ],
+    "retrato": "retratos/personagem_9002.jpg"
+  },
+  {
+    "nome": "Gwen-Aranha",
+    "genero": "Mulher",
+    "tipo": "Herói",
+    "origem": "Picada radioativa",
+    "afiliacoes": [
+      "Guerreiros da Teia"
+    ],
+    "poderes": [
+      "Agilidade",
+      "Sentido-aranha",
+      "Teias"
+    ],
+    "apelidos": [
+      "Spider-Gwen",
+      "Gwen Stacy",
+      "Ghost-Spider"
+    ],
+    "retrato": "retratos/personagem_619.jpg"
+  }
+]

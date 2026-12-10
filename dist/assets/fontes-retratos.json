@@ -1,0 +1,702 @@
+[
+  {
+    "nome": "Hulk",
+    "idFonte": 332,
+    "arquivo": "retratos/personagem_332.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/332-hulk.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Viúva Negra",
+    "idFonte": 107,
+    "arquivo": "retratos/personagem_107.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/107-black-widow.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Homem-Aranha",
+    "idFonte": 620,
+    "arquivo": "retratos/personagem_620.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/620-spider-man.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Homem de Ferro",
+    "idFonte": 346,
+    "arquivo": "retratos/personagem_346.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/346-iron-man.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Capitão América",
+    "idFonte": 149,
+    "arquivo": "retratos/personagem_149.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/149-captain-america.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Thor",
+    "idFonte": 659,
+    "arquivo": "retratos/personagem_659.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/659-thor.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Pantera Negra",
+    "idFonte": 106,
+    "arquivo": "retratos/personagem_106.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/106-black-panther.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Gavião Arqueiro",
+    "idFonte": 313,
+    "arquivo": "retratos/personagem_313.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/313-hawkeye.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Feiticeira Escarlate",
+    "idFonte": 579,
+    "arquivo": "retratos/personagem_579.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/579-scarlet-witch.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Doutor Estranho",
+    "idFonte": 226,
+    "arquivo": "retratos/personagem_226.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/226-doctor-strange.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Wolverine",
+    "idFonte": 717,
+    "arquivo": "retratos/personagem_717.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/717-wolverine.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Tempestade",
+    "idFonte": 638,
+    "arquivo": "retratos/personagem_638.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/638-storm.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Ciclope",
+    "idFonte": 196,
+    "arquivo": "retratos/personagem_196.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/196-cyclops.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Jean Grey",
+    "idFonte": 356,
+    "arquivo": "retratos/personagem_356.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/356-jean-grey.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Coisa",
+    "idFonte": 658,
+    "arquivo": "retratos/personagem_658.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/658-thing.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Mulher Invisível",
+    "idFonte": 344,
+    "arquivo": "retratos/personagem_344.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/344-invisible-woman.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Doutor Destino",
+    "idFonte": 222,
+    "arquivo": "retratos/personagem_222.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/222-doctor-doom.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Surfista Prateado",
+    "idFonte": 598,
+    "arquivo": "retratos/personagem_598.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/598-silver-surfer.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Mulher-Hulk",
+    "idFonte": 589,
+    "arquivo": "retratos/personagem_589.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/589-she-hulk.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Groot",
+    "idFonte": 303,
+    "arquivo": "retratos/personagem_303.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/303-groot.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Capitã Marvel",
+    "idFonte": 157,
+    "arquivo": "retratos/personagem_157.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/157-captain-marvel.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Visão",
+    "idFonte": 697,
+    "arquivo": "retratos/personagem_697.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/697-vision.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Falcão",
+    "idFonte": 251,
+    "arquivo": "retratos/personagem_251.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/251-falcon.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Soldado Invernal",
+    "idFonte": 714,
+    "arquivo": "retratos/personagem_714.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/714-winter-soldier.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Máquina de Combate",
+    "idFonte": 703,
+    "arquivo": "retratos/personagem_703.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/703-war-machine.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Homem-Formiga",
+    "idFonte": 31,
+    "arquivo": "retratos/personagem_31.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/31-ant-man-ii.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Vespa",
+    "idFonte": 708,
+    "arquivo": "retratos/personagem_708.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/708-wasp.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Mercúrio",
+    "idFonte": 536,
+    "arquivo": "retratos/personagem_536.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/536-quicksilver.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Demolidor",
+    "idFonte": 201,
+    "arquivo": "retratos/personagem_201.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/201-daredevil.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Justiceiro",
+    "idFonte": 530,
+    "arquivo": "retratos/personagem_530.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/530-punisher.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Elektra",
+    "idFonte": 238,
+    "arquivo": "retratos/personagem_238.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/238-elektra.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Luke Cage",
+    "idFonte": 416,
+    "arquivo": "retratos/personagem_416.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/416-luke-cage.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Jessica Jones",
+    "idFonte": 361,
+    "arquivo": "retratos/personagem_361.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/361-jessica-jones.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Punho de Ferro",
+    "idFonte": 345,
+    "arquivo": "retratos/personagem_345.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/345-iron-fist.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Cavaleiro da Lua",
+    "idFonte": 470,
+    "arquivo": "retratos/personagem_470.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/470-moon-knight.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Blade",
+    "idFonte": 112,
+    "arquivo": "retratos/personagem_112.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/112-blade.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Motoqueiro Fantasma",
+    "idFonte": 280,
+    "arquivo": "retratos/personagem_280.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/280-ghost-rider.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Deadpool",
+    "idFonte": 213,
+    "arquivo": "retratos/personagem_213.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/213-deadpool.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Cable",
+    "idFonte": 145,
+    "arquivo": "retratos/personagem_145.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/145-cable.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Dominó",
+    "idFonte": 227,
+    "arquivo": "retratos/personagem_227.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/227-domino.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Professor Xavier",
+    "idFonte": 527,
+    "arquivo": "retratos/personagem_527.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/527-professor-x.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Magneto",
+    "idFonte": 423,
+    "arquivo": "retratos/personagem_423.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/423-magneto.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Mística",
+    "idFonte": 480,
+    "arquivo": "retratos/personagem_480.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/480-mystique.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Fera",
+    "idFonte": 75,
+    "arquivo": "retratos/personagem_75.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/75-beast.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Noturno",
+    "idFonte": 490,
+    "arquivo": "retratos/personagem_490.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/490-nightcrawler.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Colossus",
+    "idFonte": 185,
+    "arquivo": "retratos/personagem_185.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/185-colossus.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Vampira",
+    "idFonte": 567,
+    "arquivo": "retratos/personagem_567.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/567-rogue.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Gambit",
+    "idFonte": 274,
+    "arquivo": "retratos/personagem_274.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/274-gambit.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Homem de Gelo",
+    "idFonte": 339,
+    "arquivo": "retratos/personagem_339.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/339-iceman.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Kitty Pryde",
+    "idFonte": 586,
+    "arquivo": "retratos/personagem_586.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/586-shadowcat.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Psylocke",
+    "idFonte": 529,
+    "arquivo": "retratos/personagem_529.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/529-psylocke.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Arcanjo",
+    "idFonte": 40,
+    "arquivo": "retratos/personagem_40.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/40-archangel.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Emma Frost",
+    "idFonte": 241,
+    "arquivo": "retratos/personagem_241.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/241-emma-frost.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Jubileu",
+    "idFonte": 372,
+    "arquivo": "retratos/personagem_372.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/372-jubilee.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Bishop",
+    "idFonte": 92,
+    "arquivo": "retratos/personagem_92.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/92-bishop.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "X-23",
+    "idFonte": 723,
+    "arquivo": "retratos/personagem_723.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/723-x-23.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Apocalipse",
+    "idFonte": 35,
+    "arquivo": "retratos/personagem_35.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/35-apocalypse.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Dentes de Sabre",
+    "idFonte": 570,
+    "arquivo": "retratos/personagem_570.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/570-sabretooth.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Fanático",
+    "idFonte": 374,
+    "arquivo": "retratos/personagem_374.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/374-juggernaut.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Senhor Sinistro",
+    "idFonte": 460,
+    "arquivo": "retratos/personagem_460.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/460-mister-sinister.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Senhor Fantástico",
+    "idFonte": 456,
+    "arquivo": "retratos/personagem_456.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/456-mister-fantastic.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Tocha Humana",
+    "idFonte": 333,
+    "arquivo": "retratos/personagem_333.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/333-human-torch.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Namor",
+    "idFonte": 481,
+    "arquivo": "retratos/personagem_481.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/481-namor.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Raio Negro",
+    "idFonte": 96,
+    "arquivo": "retratos/personagem_96.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/96-black-bolt.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Medusa",
+    "idFonte": 441,
+    "arquivo": "retratos/personagem_441.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/441-medusa.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Cristal",
+    "idFonte": 191,
+    "arquivo": "retratos/personagem_191.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/191-crystal.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Nova",
+    "idFonte": 496,
+    "arquivo": "retratos/personagem_496.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/496-nova.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Adam Warlock",
+    "idFonte": 705,
+    "arquivo": "retratos/personagem_705.jpg",
+    "imagem": "https://i.pinimg.com/originals/12/0e/9a/120e9adc00e52b5168f8f7466dccc43a.jpg",
+    "perfil": "https://www.pinterest.com/pin/480407485244060054/"
+  },
+  {
+    "nome": "Senhor das Estrelas",
+    "idFonte": 630,
+    "arquivo": "retratos/personagem_630.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/630-star-lord.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Gamora",
+    "idFonte": 275,
+    "arquivo": "retratos/personagem_275.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/275-gamora.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Drax",
+    "idFonte": 234,
+    "arquivo": "retratos/personagem_234.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/234-drax-the-destroyer.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Rocket Raccoon",
+    "idFonte": 566,
+    "arquivo": "retratos/personagem_566.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/566-rocket-raccoon.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Mantis",
+    "idFonte": 431,
+    "arquivo": "retratos/personagem_431.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/431-mantis.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Nebulosa",
+    "idFonte": 487,
+    "arquivo": "retratos/personagem_487.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/487-nebula.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Thanos",
+    "idFonte": 655,
+    "arquivo": "retratos/personagem_655.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/655-thanos.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Loki",
+    "idFonte": 414,
+    "arquivo": "retratos/personagem_414.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/414-loki.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Ultron",
+    "idFonte": 680,
+    "arquivo": "retratos/personagem_680.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/680-ultron.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Galactus",
+    "idFonte": 273,
+    "arquivo": "retratos/personagem_273.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/273-galactus.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Doutor Octopus",
+    "idFonte": 225,
+    "arquivo": "retratos/personagem_225.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/225-doctor-octopus.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Duende Verde",
+    "idFonte": 299,
+    "arquivo": "retratos/personagem_299.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/299-green-goblin.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Venom",
+    "idFonte": 687,
+    "arquivo": "retratos/personagem_687.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/687-venom.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Carnificina",
+    "idFonte": 162,
+    "arquivo": "retratos/personagem_162.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/162-carnage.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Rei do Crime",
+    "idFonte": 391,
+    "arquivo": "retratos/personagem_391.png",
+    "imagem": "https://s3.amazonaws.com/comicgeeks/characters/avatars/213.jpg?t=1772005078",
+    "perfil": "https://leagueofcomicgeeks.com/character/213/kingpin"
+  },
+  {
+    "nome": "Mystério",
+    "idFonte": 479,
+    "arquivo": "retratos/personagem_479.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/479-mysterio.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Electro",
+    "idFonte": 237,
+    "arquivo": "retratos/personagem_237.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/237-electro.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Homem-Areia",
+    "idFonte": 572,
+    "arquivo": "retratos/personagem_572.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/572-sandman.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Lagarto",
+    "idFonte": 412,
+    "arquivo": "retratos/personagem_412.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/412-lizard.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Abutre",
+    "idFonte": 701,
+    "arquivo": "retratos/personagem_701.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/701-vulture.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Kraven",
+    "idFonte": 395,
+    "arquivo": "retratos/personagem_395.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/395-kraven-the-hunter.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Rino",
+    "idFonte": 556,
+    "arquivo": "retratos/personagem_556.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/556-rhino.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Caveira Vermelha",
+    "idFonte": 550,
+    "arquivo": "retratos/personagem_550.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/550-red-skull.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Mandarim",
+    "idFonte": 430,
+    "arquivo": "retratos/personagem_430.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/430-mandarin.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Abominável",
+    "idFonte": 4,
+    "arquivo": "retratos/personagem_4.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/4-abomination.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Hela",
+    "idFonte": 321,
+    "arquivo": "retratos/personagem_321.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/321-hela.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Odin",
+    "idFonte": 498,
+    "arquivo": "retratos/personagem_498.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/498-odin.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Dormammu",
+    "idFonte": 232,
+    "arquivo": "retratos/personagem_232.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/232-dormammu.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Nick Fury",
+    "idFonte": 489,
+    "arquivo": "retratos/personagem_489.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/489-nick-fury.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  },
+  {
+    "nome": "Homem-Aranha (Miles Morales)",
+    "idFonte": 9001,
+    "arquivo": "retratos/personagem_9001.jpg",
+    "imagem": "https://s3.amazonaws.com/comicgeeks/characters/avatars/71.jpg",
+    "perfil": "https://leagueofcomicgeeks.com/character/71/miles-morales"
+  },
+  {
+    "nome": "Ms. Marvel",
+    "idFonte": 9002,
+    "arquivo": "retratos/personagem_9002.jpg",
+    "imagem": "https://s3.amazonaws.com/comicgeeks/characters/avatars/87196.jpg?t=1715480772",
+    "perfil": "https://leagueofcomicgeeks.com/character/87196/ms-marvel"
+  },
+  {
+    "nome": "Gwen-Aranha",
+    "idFonte": 619,
+    "arquivo": "retratos/personagem_619.jpg",
+    "imagem": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/sm/619-spider-gwen.jpg",
+    "perfil": "https://github.com/akabab/superhero-api"
+  }
+]
